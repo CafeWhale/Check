@@ -1,0 +1,8 @@
+# هر خط یک لینک raw گیت‌هاب. خطوط خالی و خطوطی که با # شروع می‌شوند نادیده گرفته می‌شوند.
+https://raw.githubusercontent.com/CafeWhale/UcAmnezia/refs/heads/main/UcAmnezia.txt
+https://raw.githubusercontent.com/CafeWhale/UC/refs/heads/main/OpenConnect.txt
+https://raw.githubusercontent.com/CafeWhale/UC/refs/heads/main/output/sub.txt
+https://raw.githubusercontent.com/UCSubLink/UCIRANIR/refs/heads/main/output/X.txt
+https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UCsstp.txt
+https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UcOvpn.txt
+https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UcL2tp.txt
