@@ -6,3 +6,5 @@ https://raw.githubusercontent.com/UCSubLink/UCIRANIR/refs/heads/main/output/X.tx
 https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UCsstp.txt
 https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UcOvpn.txt
 https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UcL2tp.txt
+https://raw.githubusercontent.com/UCIRAN-X/X/refs/heads/bridges/tor.txt
+https://raw.githubusercontent.com/UCIRAN-X/X/refs/heads/psiphon/psiphon.txt
