@@ -8,5 +8,6 @@ https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UcL2t
 https://raw.githubusercontent.com/isfzero/code1x/refs/heads/bridges/tor.txt
 https://raw.githubusercontent.com/isfzero/code1x/refs/heads/psiphon/psiphon.txt
 https://raw.githubusercontent.com/UcMuse/UCTop/main/Proton.txt
+https://raw.githubusercontent.com/UcMuse/UCTop/refs/heads/main/Bear.txt
 https://raw.githubusercontent.com/CafeWhale/UC/refs/heads/main/OpenConnect.txt
 https://raw.githubusercontent.com/UcMuse/UCTop/refs/heads/main/UCTop.txt
