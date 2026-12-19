@@ -1,5 +1,5 @@
 گزارش بررسی لینک‌ها
-زمان بررسی: 2026-12-19 23:27 (تهران) | 2026-12-19 19:57 UTC
+زمان بررسی: 2026-12-20 02:59 (تهران) | 2026-12-19 23:29 UTC
 ======================================================================
 
 https://raw.githubusercontent.com/CafeWhale/UcAmnezia/refs/heads/main/UcAmnezia.txt
@@ -8,29 +8,29 @@ https://raw.githubusercontent.com/CafeWhale/UcAmnezia/refs/heads/main/UcAmnezia.
   commit: f342e92
 
 https://raw.githubusercontent.com/CafeWhale/UC/refs/heads/main/output/sub.txt
-  وضعیت: OK (200) - 188248 بایت
-  آخرین بروزرسانی: 2026-12-19 17:47 (تهران) | 2026-12-19 14:17 UTC
-  commit: 6c4aa04
+  وضعیت: OK (200) - 205593 بایت
+  آخرین بروزرسانی: 2026-12-20 02:37 (تهران) | 2026-12-19 23:07 UTC
+  commit: 6c83b31
 
 https://raw.githubusercontent.com/UCSubLink/UCIRANIR/refs/heads/main/output/X.txt
-  وضعیت: OK (200) - 55997 بایت
-  آخرین بروزرسانی: 2026-12-19 19:32 (تهران) | 2026-12-19 16:02 UTC
-  commit: d4cf4f8
+  وضعیت: OK (200) - 55482 بایت
+  آخرین بروزرسانی: 2026-12-20 00:32 (تهران) | 2026-12-19 21:02 UTC
+  commit: ab823a4
 
 https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UCsstp.txt
-  وضعیت: OK (200) - 3607 بایت
-  آخرین بروزرسانی: 2026-12-19 23:22 (تهران) | 2026-12-19 19:52 UTC
-  commit: f8a8f9e
+  وضعیت: OK (200) - 4878 بایت
+  آخرین بروزرسانی: 2026-12-20 02:39 (تهران) | 2026-12-19 23:09 UTC
+  commit: 876dd4d
 
 https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UcOvpn.txt
-  وضعیت: OK (200) - 680916 بایت
-  آخرین بروزرسانی: 2026-12-19 19:03 (تهران) | 2026-12-19 15:33 UTC
-  commit: d115689
+  وضعیت: OK (200) - 734332 بایت
+  آخرین بروزرسانی: 2026-12-20 02:47 (تهران) | 2026-12-19 23:17 UTC
+  commit: 741f387
 
 https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UcL2tp.txt
-  وضعیت: OK (200) - 1993 بایت
-  آخرین بروزرسانی: 2026-12-19 16:16 (تهران) | 2026-12-19 12:46 UTC
-  commit: c4e70ad
+  وضعیت: OK (200) - 1671 بایت
+  آخرین بروزرسانی: 2026-12-20 01:11 (تهران) | 2026-12-19 21:41 UTC
+  commit: b3dcb87
 
 https://raw.githubusercontent.com/isfzero/code1x/refs/heads/bridges/tor.txt
   وضعیت: OK (200) - 60322 بایت
