@@ -1,56 +1,56 @@
 گزارش بررسی لینک‌ها
-زمان بررسی: 2026-12-29 16:32 (تهران) | 2026-12-29 13:02 UTC
+زمان بررسی: 2026-12-30 01:54 (تهران) | 2026-12-29 22:24 UTC
 ======================================================================
 
 https://raw.githubusercontent.com/CafeWhale/UcAmnezia/refs/heads/main/UcAmnezia.txt
-  وضعیت: OK (200) - 452249 بایت
-  آخرین بروزرسانی: 2026-12-29 15:00 (تهران) | 2026-12-29 11:30 UTC
-  commit: c2cddc6
+  وضعیت: OK (200) - 452017 بایت
+  آخرین بروزرسانی: 2026-12-29 21:00 (تهران) | 2026-12-29 17:30 UTC
+  commit: 075dd86
 
 https://raw.githubusercontent.com/CafeWhale/UC/refs/heads/main/output/sub.txt
-  وضعیت: OK (200) - 180217 بایت
-  آخرین بروزرسانی: 2026-12-29 16:11 (تهران) | 2026-12-29 12:41 UTC
-  commit: 4b04ae4
+  وضعیت: OK (200) - 182094 بایت
+  آخرین بروزرسانی: 2026-12-30 01:53 (تهران) | 2026-12-29 22:23 UTC
+  commit: afd6007
 
 https://raw.githubusercontent.com/UCSubLink/UCIRANIR/refs/heads/main/output/X.txt
-  وضعیت: OK (200) - 51755 بایت
-  آخرین بروزرسانی: 2026-12-29 11:08 (تهران) | 2026-12-29 07:38 UTC
-  commit: 23d6e2b
+  وضعیت: OK (200) - 54377 بایت
+  آخرین بروزرسانی: 2026-12-29 21:50 (تهران) | 2026-12-29 18:20 UTC
+  commit: 8082c91
 
 https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UCsstp.txt
-  وضعیت: OK (200) - 4748 بایت
-  آخرین بروزرسانی: 2026-12-29 16:14 (تهران) | 2026-12-29 12:44 UTC
-  commit: 6b6a668
+  وضعیت: OK (200) - 4120 بایت
+  آخرین بروزرسانی: 2026-12-30 01:45 (تهران) | 2026-12-29 22:15 UTC
+  commit: daf8abf
 
 https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UcOvpn.txt
-  وضعیت: OK (200) - 934584 بایت
-  آخرین بروزرسانی: 2026-12-29 11:02 (تهران) | 2026-12-29 07:32 UTC
-  commit: 1109f19
+  وضعیت: OK (200) - 640848 بایت
+  آخرین بروزرسانی: 2026-12-29 21:43 (تهران) | 2026-12-29 18:13 UTC
+  commit: e07ba3b
 
 https://raw.githubusercontent.com/CafeWhale/ovpn-sstp-l2tp/refs/heads/main/UcL2tp.txt
-  وضعیت: OK (200) - 2398 بایت
-  آخرین بروزرسانی: 2026-12-29 11:10 (تهران) | 2026-12-29 07:40 UTC
-  commit: 86240a2
+  وضعیت: OK (200) - 1879 بایت
+  آخرین بروزرسانی: 2026-12-29 23:58 (تهران) | 2026-12-29 20:28 UTC
+  commit: ba4506b
 
 https://raw.githubusercontent.com/isfzero/code1x/refs/heads/bridges/tor.txt
-  وضعیت: OK (200) - 59850 بایت
-  آخرین بروزرسانی: 2026-12-29 10:59 (تهران) | 2026-12-29 07:29 UTC
-  commit: 062fe70
+  وضعیت: OK (200) - 59842 بایت
+  آخرین بروزرسانی: 2026-12-29 22:32 (تهران) | 2026-12-29 19:02 UTC
+  commit: 3690256
 
 https://raw.githubusercontent.com/isfzero/code1x/refs/heads/psiphon/psiphon.txt
   وضعیت: OK (200) - 444 بایت
-  آخرین بروزرسانی: 2026-12-29 11:26 (تهران) | 2026-12-29 07:56 UTC
-  commit: 7173c68
+  آخرین بروزرسانی: 2026-12-29 23:03 (تهران) | 2026-12-29 19:33 UTC
+  commit: 5a81625
 
 https://raw.githubusercontent.com/UcMuse/UCTop/main/Proton.txt
   وضعیت: OK (200) - 1539018 بایت
-  آخرین بروزرسانی: 2026-12-29 12:38 (تهران) | 2026-12-29 09:08 UTC
-  commit: aa68084
+  آخرین بروزرسانی: 2026-12-29 20:30 (تهران) | 2026-12-29 17:00 UTC
+  commit: d790aa4
 
 https://raw.githubusercontent.com/UcMuse/UCTop/refs/heads/main/Bear.txt
-  وضعیت: OK (200) - 3285220 بایت
-  آخرین بروزرسانی: 2026-12-29 12:58 (تهران) | 2026-12-29 09:28 UTC
-  commit: 91362c5
+  وضعیت: OK (200) - 3206086 بایت
+  آخرین بروزرسانی: 2026-12-29 20:54 (تهران) | 2026-12-29 17:24 UTC
+  commit: 4c8dd4a
 
 https://raw.githubusercontent.com/UcMuse/UCTop/refs/heads/main/Zoog.txt
   وضعیت: OK (200) - 57048 بایت
